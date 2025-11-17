@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# MATLAB
+.mat
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv/
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# PyTorch
+*.pt
+*.pth
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+.pdf
+.ply
+.stl
+.pkl
+.pt
+
+
+
+
+# Logs
+logs/
+*.log
+
+# VSCode
+.vscode/

@@ -1,0 +1,15 @@
+cfg = {
+    "data_root": "./data",
+    "val_fraction": 0.1,
+    "batch_size": 8,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "epochs": 200,
+    "patience": 10,
+    "hidden_channels": 128,
+    "latent_dim": 64,
+    "normalize": True,
+    "use_cuda": True,
+    "seed": 42,
+    "save_path": "model_final.pt",
+}

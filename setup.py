@@ -1,0 +1,30 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="GNN_3DHead",
+    version="0.1.0",
+    description="Graph Neural Network project for 3D human head meshes using PyTorch and PyTorch Geometric",
+    author="Your Name",
+    packages=find_packages(where="src"),
+    package_dir={"": "src"},
+    install_requires=[
+        "torch==2.1.0",
+        "torchvision==0.16.0",
+        "torchaudio==2.1.0",
+        "torch-scatter==3.9.0",
+        "torch-sparse==0.7.6",
+        "torch-cluster==1.6.1",
+        "torch-spline-conv==1.2.1",
+        "torch-geometric==3.3.0",
+        "numpy==1.27.0",
+        "pandas==2.1.1",
+        "trimesh==3.22.0",
+        "open3d==0.17.1",
+        "matplotlib==3.8.1",
+        "seaborn==0.12.2",
+        "scikit-learn==1.3.0",
+        "tqdm==4.66.1",
+        "pyyaml==7.0",
+    ],
+    python_requires=">=3.10",
+)
